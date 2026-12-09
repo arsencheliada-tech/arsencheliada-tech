@@ -61,14 +61,9 @@ I like understanding how things work under the hood and finding simple solutions
 ### Projects on GitHub
 
 #### [E-Commerce Store](https://github.com/arsencheliada-tech/E-commerce-Store-main)
-Full-stack online shop: customer storefront, separate admin panel for products and orders, and a REST API with Swagger docs. Each part is containerized and deployed to Google Cloud Run via Cloud Build.
+Full-stack online shop: customer storefront, separate admin panel for products and orders, and a REST API with Swagger docs. Each part is containerized, with Cloud Build configs for deployment to Google Cloud Run.
 `React` `Tailwind CSS` `FastAPI` `PostgreSQL` `Docker` `Google Cloud Run`
 
-<p>
-  <a href="https://ecommerce-frontend-192614808954.us-central1.run.app"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=for-the-badge" /></a>
-  <a href="https://ecommerce-admin-frontend-192614808954.us-central1.run.app"><img src="https://img.shields.io/badge/Admin_Panel-0EA5E9?style=for-the-badge" /></a>
-  <a href="https://ecommerce-backend-192614808954.us-central1.run.app/docs"><img src="https://img.shields.io/badge/API_Docs-009688?style=for-the-badge&logo=fastapi&logoColor=white" /></a>
-</p>
 
 #### [Plane — self-hosted setup](https://github.com/arsencheliada-tech/plane-preview)
 My working copy of [Plane](https://github.com/makeplane/plane), the open-source project management tool (issues, cycles, modules, roadmaps). Used to study and run a large TypeScript monorepo: web, admin and real-time apps on React, API on Django, deployment with Docker.

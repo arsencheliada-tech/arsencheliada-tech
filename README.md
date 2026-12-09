@@ -65,12 +65,12 @@ Full-stack online shop: customer storefront, separate admin panel for products a
 `React` `Tailwind CSS` `FastAPI` `PostgreSQL` `Docker` `Google Cloud Run`
 
 
-#### [Plane — self-hosted setup](https://github.com/arsencheliada-tech/plane-preview)
-My working copy of [Plane](https://github.com/makeplane/plane), the open-source project management tool (issues, cycles, modules, roadmaps). Used to study and run a large TypeScript monorepo: web, admin and real-time apps on React, API on Django, deployment with Docker.
+#### [Plane](https://github.com/arsencheliada-tech/plane-preview)
+Open-source project management tool. Issues, cycles, modules and roadmaps. Large TypeScript monorepo with web, admin and real-time apps on React, a Django API and Docker deployment.
 `TypeScript` `React` `Turborepo` `Django` `PostgreSQL` `Docker`
 
-#### [DocsGPT — self-hosted setup](https://github.com/arsencheliada-tech/DocsGPT)
-My working copy of [DocsGPT](https://github.com/arc53/DocsGPT), an open-source platform for AI agents that answer questions from your own documents. Used to explore a production RAG stack: document ingestion, vector search and LLM answers with citations.
+#### [DocsGPT](https://github.com/arsencheliada-tech/DocsGPT)
+Open-source platform for AI agents that answer questions from your own documents. Production RAG stack: document ingestion, vector search and LLM answers with citations.
 `Python` `React` `RAG` `LLM` `Vector search` `Docker`
 
 ---
